@@ -1,0 +1,8 @@
+numpy
+pandas
+xgboost
+joblib
+treys
+pyarrow
+tqdm
+scikit-learn
